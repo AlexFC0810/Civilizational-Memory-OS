@@ -1,0 +1,32 @@
+# Reality-Weighted Game Theory — cooperation and restraint pilot
+Date: 2026-12-09. Draft research experiment, not canon, a historical simulation, a military model, or a religious-population ranking. Existing #107/#54/#98/#112 and Fruit Stack method own adjudication. Companion: ../scripts/rwgt-cooperation-pilot.mjs. RWGT name recovers earlier founder concept (limited rationality, incentives, hidden information, dynamics); exact legacy repo path unverified. No new organization.
+
+## Question and source anchors
+Can a moral framework encourage cooperation without requiring people to accept exploitation? Distinguish good intention, credible reciprocity, reconciliation, protection of third parties, and power abuse.
+- Q2:190–193 prohibits transgression and discusses fighting/cessation; Q22:39–40 grants permission to the wronged and mentions protection of monasteries, churches, synagogues and mosques; Q4:90 excludes fighting against those withdrawing and offering peace; Q8:61–62 instructs inclination toward peace despite possible deception; Q5:8 prohibits hostility inducing injustice; Q60:8–9 distinguishes peaceful people from persecutors; Q42:40–43 connects proportional response, pardon and wrongdoing. Primary references https://quran.com/2/190 ; https://quran.com/al-hajj/39-40 ; https://quran.com/4/90 ; https://corpus.quran.com/translation.jsp?chapter=8&verse=61 ; https://quran.com/5/8 ; https://quran.com/60/8 ; https://quran.com/42/40 .
+- Scholarly support: https://www.mdpi.com/2077-1444/13/2/124 (Defending Victims, Practicing Restraint: God-Consciousness and the Use of Force in the Qur'an); https://academic.oup.com/ejil/article/24/1/343/438602 (The Use of Force under Islamic Law). Defensive holistic interpretations exist and are argued in the literature. Q9:4–6, 9:29 and historical expansions need separate close analysis; classical offensive-war and abrogation interpretations also exist. No claim all historical wars defensive or all verses uncontested. Quran-first normative reading is not proof of a regime's compliance.
+- Religious moral formation: https://pubmed.ncbi.nlm.nih.gov/38407059/ (2024 meta-analysis finds religiosity/prosociality association stronger for self-reports than behavioral measures); https://pubmed.ncbi.nlm.nih.gov/26785995/ (religion and cultural evolution of cooperation, including intergroup competition); https://www.sciencedirect.com/science/article/pii/S1090513824000692 (2024 review finds unclear actual trustworthiness evidence despite religious actors often perceived as trustworthy). Religious norms can shape behavior; no proof of unique causal source or superiority of a religious group. Compare actual observance, mechanisms, selection and reporting bias.
+- Model precedent: Nowak & Sigmund, Nature 355, 250 (1992), https://www.nature.com/articles/355250a0 ; https://ideas.repec.org/a/sae/jocore/v39y1995i1p183-189.html (noise, generosity, contrition). The model is inspired by generic repeated games, not a mathematical representation of Quranic law.
+
+## Minimal working model
+Two-player repeated social/economic exchange. C = cooperate, D = withhold cooperation (not fighting, harm or military action). Conventional illustrative Prisoner's Dilemma payoffs for CC/CD/DC/DD = (3,0,5,1) for focal player and (3,5,0,1) for counterpart. Forty rounds, independent 2% action flips, exact expected values using four-state Markov transitions. Four strategies: unconditional cooperation, unconditional withdrawal, strict reciprocity, reciprocity with 10% repair attempt after noncooperation. Counterparts are a fixed mixture of strict reciprocal and unconditional withdrawal, not actual population prevalence, and payoffs are arbitrary. Report both players' utility, cooperation and unilateral exposure; never treat utility as moral worth.
+
+Computed sample, per-round focal utility:
+| Nonreciprocating counterpart share | unconditional cooperation | unconditional withdrawal | strict reciprocity | repair |
+|---:|---:|---:|---:|---:|
+| 0% | 2.923 | 1.230 | 2.662 | 2.780 |
+| 25% | 2.212 | 1.187 | 2.251 | 2.315 |
+| 75% | 0.791 | 1.102 | 1.428 | 1.387 |
+| 100% | 0.080 | 1.060 | 1.016 | 0.922 |
+
+At 25% nonreciprocity, mutual cooperation is 71.1%, 0.1%, 42.2%, 52.2%, respectively; focal unilateral exposure 26.9%, 1.9%, 15.0%, 14.4%. In this artificial setting, repair reduces some retaliatory cycles; unconditional cooperation has highest focal utility when all counterparts reciprocate, and withdrawal when none does. No universal winning strategy. Eight exact/boundary tests passed in JS execution: known deterministic cases, conservation, symmetry, random-error limit, mixture endpoints. CLI execution in checked-out repo not yet verified. Reproduce with node scripts/rwgt-cooperation-pilot.mjs.
+
+## Road to historical fidelity (not yet implemented)
+1. Actor heterogeneity: limited information, different incentives, changing commitments, capacity, institutional constraints, legitimacy, beliefs and actual compliance; do not assign traits by religious or ethnic label.
+2. Time and shocks: geography, wealth, famine, displacement, technology, corruption, generational transfer, institutions; calibrate with contemporaneous dated evidence and ranges rather than imagined personality scores.
+3. Institutional layer: independent courts, enforceable agreements, transparency, charity, education, rights and grievance procedures. Explicitly model capture and bad-faith use of moral language.
+4. Non-negotiable moral constraints: human dignity, protection of uninvolved people, freedom of conscience; no optimization of coercion or treating victims as disposable payoff. Record rights and harms separately from utility; evaluate all sides consistently.
+5. Validation: compare to documented cases and alternative explanations; preregister hypotheses, sensitivity intervals, out-of-sample tests and failure conditions. Historical causal findings need evidence outside a simulation. Do not frame non-Abrahamic or Jewish traditions as lacking moral values; compare specific rules and actors.
+6. Educational delivery: one model, transparent assumptions, sliders for abstract cooperation/noise, explanations of counterintuitive results; never label a policy or people "Islamic" solely because it scores well.
+
+Next proof: review model against prior RWGT materials and existing Quran-first authority hierarchy, then one documented peace/reconciliation case with independent source witnesses and concrete counterexamples. No public deployment, no source-grade promotion.
