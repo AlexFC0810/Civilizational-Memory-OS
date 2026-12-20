@@ -26,6 +26,8 @@ A fresh thread should begin from this repo's **accepted canon and actual evidenc
 
 **House of Wisdom launcher:** For a free-form new investigation or parallel research missions, use [HOUSE_OF_WISDOM_CONTINUOUS_DISCOVERY_BOOT.md](prompt-library/HOUSE_OF_WISDOM_CONTINUOUS_DISCOVERY_BOOT.md). Its run modes retrieve the evidence floor, seek genuinely new sources, form bounded archetypes, and save the **delta**. Companion working research in [CMOS draft PR #111](https://github.com/AlexFC0810/Civilizational-Memory-OS/pull/111) covers phase archetypes and ranked golden threads; a draft PR is not accepted canon.
 
+**Polymath Discovery & Golden Ages Renewal trigger (2026-12-20):** When the founder asks about scientific signs in the Qur'an, Muslim polymaths, applying historical scientific methods with AI, research-driven enterprise, or creating another Golden Age, retrieve the [initiative charter](initiatives/polymath-discovery/README.md), [research issue #121](https://github.com/AlexFC0810/Civilizational-Memory-OS/issues/121) and [Scholarly Instruments Atlas](research-programs/SCHOLARLY_INSTRUMENTS_ATLAS.md). Preserve founder-endorsed speech-worthy prose under the conversation protocol. This is a working research initiative, not a scientific verdict or publication clearance.
+
 **No three-page onboarding before every task:** Read this boot, run targeted repo search, load just the governing files for that task, inspect latest issues/PRs, then execute.
 
 ## The map: where each kind of work lives
