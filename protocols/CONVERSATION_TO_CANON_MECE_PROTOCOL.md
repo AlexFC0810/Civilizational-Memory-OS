@@ -130,6 +130,8 @@ Do not flatten everything into “knowledge.”
 
 Preserve the full synthesis and conversation context in a dated log.
 
+**Founder-directed standing rule (2026-12-20):** Automatically preserve unusually valuable assistant replies when they contain new synthesis, compelling original language, mission framing, research breakthroughs or reusable techniques. Explicit founder endorsement (e.g. “worth saving,” “worth saying in a speech”) is a capture trigger, not a requirement for every future capture. Preserve original prose verbatim where retrievable, before compressing; retain relevant user context, why it matters, provenance, source links, reuse candidates, known limitations and review status. If the whole response is unavailable, preserve exact excerpts and clearly label any reconstructed synthesis. Put factual propositions in the evidence/claim system, unverified ideas in research, and speech-ready aspirations in a dated conversation record linked to the owning initiative. Retrieve and reuse before reinventing; do not publish by default. First worked example: [2026-12-20 polymath discovery founder mission](../conversation-logs/2026-12-20_polymath-discovery-founder-mission.md).
+
 ### Step 2 — Atomize
 
 Split:
