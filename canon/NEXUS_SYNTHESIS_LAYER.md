@@ -226,3 +226,7 @@ It is:
 > **Nexus must be opinionated enough to connect the dots, disciplined enough to show the dots, and corrigible enough to redraw the picture.**
 
 > **The founder supplies the signal. Humanity supplies the minds. Evidence supplies the constraints. Nexus supplies the integration. Reality keeps the final vote.**
+
+## Applied Pareto synthesis (2026-12-20)
+
+See the [founder synthesis and civilizational-resilience case](../research-notes/2026-12-20_islamic-civilizational-resilience-and-pareto-synthesis.md) for an application of Integrator, Compiler and Steward modes: preserve the whole evidence trail, retrieve the existing conclusion, surface the few independently supported connections that most change understanding or action, and retain breaker evidence. This is a working research case, not a new historical verdict or an assumption that the evidence follows an exact 80/20 distribution.
