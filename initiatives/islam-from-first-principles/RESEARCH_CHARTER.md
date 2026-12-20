@@ -8,6 +8,9 @@ Study what the Qur'an actually says—starting with the Arabic—about the centr
 
 This is a **Qur'an-centered interpretive program**, not a claim that Muslim traditions universally endorse Qur'an-only theology. A tradition may be supplementary and illuminating without inheriting the textual certainty of the Qur'an; its role and authority are disputed theological questions.
 
+## Public 80/20 synthesis — founder direction 2026-12-20
+**Translation is a means. Understanding is the mission. Transformation is the ambition.** Prioritize the high-leverage teachings and their synthesis: the human being the Qur'an calls toward, the society those teachings imply, and actual civilizational fruit across the Prophetic age and successive Islamic Golden Ages. The public experience leads with God's oneness and accountability, righteousness as belief plus conduct, mercy, justice, sanctity of life, dignity of the vulnerable, conscience, stewardship and knowledge. Technical linguistic analysis stays available in a translation laboratory and earns prominence when it materially affects understanding. Follow the [Pareto synthesis and whole-Qur'an roadmap](PARETO_SYNTHESIS_V0_1.md), which records the founder direction, selection heuristic, anchor verses, comparative animal-welfare case, and research evidence/approval gate. This is editorial prioritization, not a numerical ranking of revelation. Preserve rigorous primary-source inquiry and the distinction between principle, jurisprudence, actual practice and modern application.
+
 ## The Pareto core (hypotheses, not a canonical ranking)
 1. Mercy (ر ح م): God's repeated self-description; investigate rahman/rahim nuances, 1:1, 1:3, 6:12, 7:156, 39:53, 21:107.
 2. Justice/equity (ع د ل; ق س ط): 4:135, 5:8, 16:90. Moral decisions must protect vulnerable persons and remain fair even toward opponents.
@@ -38,7 +41,7 @@ These counts have *different semantic coverage*; root counts are not direct comp
 8. **Grades:** verified text / broadly supported interpretation / contested / hypothesis / unverified. Publish correction date, links, and a reproducibility receipt.
 9. **Publishing gate:** public explainer may be issued once accurate and authorized; automated social clips and per-item releases require the Truth & Peace Engine's explicit individual approval rule.
 
-## Cases in priority order
+## Research case lanes (not homepage priority order)
 - **001: Mercy as recurring framing and its relationship to justice.** Anchor 1:1, 16:90, 4:135, 17:36; handle chapter-opening counts; potential challenges: divine justice and punitive passages.
 - **002: Apostasy, coercion, and law.** Contrast 2:256, 4:137, 10:99, 18:29 with the later hadith and various classical jurisprudential frameworks. Do not pretend one sentence resolves all schools.
 - **003: Intoxicants across moral, communal, individual, clinical domains.** 2:219, 4:43, 5:90–91 and 5:48; common/community law variation in 5:48 does not itself create a private exemption from 5:90–91. Safety and clinical research are empirical categories, not permission slips. Distinguish recreational use from supervised trials. FDA's 2024 refusal of MDMA-for-PTSD approval and emerging research are relevant; require dated update.
