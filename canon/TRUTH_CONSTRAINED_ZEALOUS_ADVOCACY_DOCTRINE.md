@@ -161,6 +161,8 @@ Before deployment, ask:
 
 A response that fails this audit returns to drafting even if every sentence is technically accurate.
 
+**Finisher check — comparative synthesis (2026-12-22):** Does the answer connect the strongest source-locked fact or fair comparison to the actual conclusion in dispute, rather than end with an intermediate finding? Perform the [comparative synthesis finisher](FRUIT_STACK_AND_COMPARATIVE_HISTORY_METHOD.md#comparative-synthesis-finisher--founder-refinement-2026-12-22) when history, moral progress or group comparisons are at issue. Reconstruct ordinary contemporaneous alternatives, compare equivalent layers and measures, explain the consequence, and test the strongest rival account. Do not confuse historical context with moral permission, or evidence of a local pattern with proof of collective responsibility. Lead with the full supported inference, not caveat padding; material uncertainty remains part of the claim. The aim is a conclusion that withstands scrutiny, not a guaranteed favorable answer, applause or humiliation of a person.
+
 ## Canonical maxim
 
 > **Truth internally. Advocacy externally. Never lie for the client; never abandon the client to a dishonest frame.**
