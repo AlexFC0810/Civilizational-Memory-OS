@@ -371,3 +371,48 @@ Questions:
 6. Simple stock-flow model of enslavement inputs and manumission exits.
 7. Public essay: `Did Islam Abolish Slavery, Preserve It, or Build a Transition System?`
 8. Debate card distinguishing modern abolition, proto-abolition, mitigation, and transition architecture.
+
+## 15. Source hardening: personhood, language, manumission and power (2026-12-24)
+
+Research additions, not finalized public claims. See [book blueprint](../initiatives/islam-from-first-principles/CIVILIZATIONAL_OPERATING_SYSTEM_BOOK_BLUEPRINT.md), existing LB-12/LB-42/LB-04 and CMOS-0024. Do not create a parallel claim index.
+
+### Textual foundations
+
+| Quran anchor | Textual observation (working paraphrase) | Boundary |
+|---|---|---|
+| [2:177](https://quran.com/2/177), [90:11–13](https://quran.com/90/11-13) | Emancipation/for freeing people in bondage is among righteous actions. | Virtue is not itself a universal abolition decree. |
+| [9:60](https://quran.com/9/60) | Riqab included among zakat recipients/purposes. | Quantify actual spending only from records; legal scope varies. |
+| [4:92](https://quran.com/4/92), [5:89](https://quran.com/5/89), [58:3–4](https://quran.com/58/3-4) | Emancipation prescribed as expiation in specified circumstances, with conditions/alternatives. | Read complete adjacent verses, do not flatten all to unconditional requirement. |
+| [24:33](https://quran.com/24/33) | Calls for emancipation contracts with those seeking them when specified good is found, directs material assistance, and prohibits coercing female dependents/enslaved women into prostitution in the specified context. | Interpretive disagreement about obligation and conditions; not proof all ownership or concubinage prohibited. |
+| [47:4](https://quran.com/47/4) | After the battlefield capture passage, names release freely or for ransom. | Whether exhaustive across all war-captive situations is disputed; do not erase other verses and traditional legal readings. |
+| [4:24–25](https://quran.com/4/24-25), [23:5–6](https://quran.com/23/5-6), [70:29–30](https://quran.com/70/29-30) | Wording about those held in one's right hand; historically read as recognizing enslaved status and in specified passages permitting concubinage. | Examine contextual, grammatical and reform readings; historical legal permission is not evidence of freely given consent. Investigate agency and sexual coercion directly. |
+| [49:13](https://quran.com/49/13), [30:22](https://quran.com/30/22), [4:135](https://quran.com/4/135) | Shared origins and human diversity, rejection of lineage as the criterion of rank before God, impartial justice. | Strong anti-supremacist principle, not proof absence of racism, discrimination, inherited slave status or ethnic stratification in Muslim societies. |
+
+### Terminology: do not equate slavery with employment
+
+Arabic terms include ʿabd (عبد, context can also mean a servant/worshipper of God), raqabah/riqāb (رقبة/رقاب, neck(s) as metonym in emancipation contexts), mamlūk (مملوك, possessed person), amah (أمة, enslaved woman), and contextual mā malakat aymānukum (ما ملكت أيمانكم, those held in one's right hand). Fatā/fatāh and other references require contextual philology. They are not interchangeable status words. A term's spiritual or polite sense does not negate the legal status of a person in a particular passage.
+
+The 1926 Slavery Convention definition centers exercise of ownership-like powers over a person ([OHCHR terminology guide, p.83](https://www.ohchr.org/sites/default/files/Documents/Issues/Children/SR/TerminologyGuidelines_en.pdf#page=83)); here used as an analytical comparator, not an anachronistic claim that historical legal systems used modern definitions. Fixed-term contractual service, debt bondage, serfdom, and transferable/hereditary human ownership need separate treatment; some indenture was coercive as well. Islamic societies contained varied systems, including legally enslaved persons who could be bought, sold, inherited and could not freely leave; this cannot accurately be renamed indentured servitude across the board. Nor were all such systems institutionally identical to Atlantic racial chattel slavery. Compare ownership, entry, duration, exit, transferable status, gender, consent, family separation, inheritance, economic conditions and enforceability instead of substituting labels.
+
+Specialist leads inspected:
+- [Encyclopaedia Iranica, Regulations Governing Slavery in Islamic Jurisprudence](https://www.iranicaonline.org/articles/barda-vi/), documents manumission/expiation and divergent juristic doctrines including ownership and sale.
+- [Slavery in Medieval Arabia](https://doi.org/10.1007/978-3-031-13260-5_8), and [Slavery in Islamic West Africa](https://doi.org/10.1007/978-3-031-13260-5_27), modern historical handbook chapters; the latter documents legal escape pathways alongside practical dependencies on owner's cooperation and gender differences. Extract full primary references next.
+- [Encyclopaedia of the Qur'an, Concubines, p.396](https://almuslih.org/wp-content/uploads/Library/McAuliffe%2C%20J%20-%20Encyclopaedia%20-%201.pdf#page=434); scholarly discussion of relevant verses and classical exegetical readings. [Modern sexual-autonomy treatment](https://doi.org/10.3390/rel16091208) as a critical secondary lead, not a substitute for original jurisprudence.
+- Next trace primary legal sources (Tabari, Ibn Qudama, comparative school texts; Kecia Ali's work on marriage and slavery) and actual case records. Ask who could refuse, who controlled exit, whose voice survives, and whether rules were enforced.
+
+### Hadith: concrete ethical exemplars and source boundaries
+| Collection / link | Report's normative or narrative content (paraphrase) | Audit |
+|---|---|---|
+| [Bukhari 30](https://sunnah.com/bukhari:30) | Abu Dharr rebuked for insulting a person's mother; people subject to his authority described as brethren, with shared quality of food/clothes and duties not to overburden and to assist. | Collection evidence; do not claim all owners complied or infer full civil equality. |
+| [Bukhari 2552](https://sunnah.com/bukhari:2552) | Warns against calling a human owner rabb (lord) and against derogatory possessive labels ʿabdī/amatī for enslaved people; recommends alternative address (sayyidī/mawlāya; fatā/fatāh/ghulām). | Directly answers terminology lead; these etiquette distinctions do not eliminate ownership. |
+| [Muslim 1657a](https://sunnah.com/muslim:1657a) | Manumission as expiation for unjust striking/slapping of an owned person. | Legal enforcement and applicability by school unverified; tradition not direct Quran statement. |
+| [Bukhari 3754](https://sunnah.com/bukhari:3754) | Umar described Abu Bakr as their sayyid and Bilal, freed by Abu Bakr, also as their sayyid. | Narrative in later collection; striking status reversal, not a population estimate. |
+| [Abu Dawud 499](https://sunnah.com/abudawud:499) | Traditional account of the originating call to prayer assigns Bilal the role; traditionally recognized as first muezzin. | Trace parallel accounts and critical chronology; no need to claim autographic contemporaneous record. |
+
+### Umar and the camel
+The story of Umar sharing a camel with an attendant on the journey to Jerusalem is a promising portrait of humility but not verified in an early source. [Dorar narrative](https://dorar.net/en/history/190) and [Al-Hakam sermon](https://www.alhakam.org/friday-sermon-men-of-excellence-hazrat-umar-r-a-ibn-al-khattab-24-september-2021) contain variants; the latter references later retellings and a separate chronicle account. Identify earliest Arabic source, edition/page, chain if any, and compare details and independently attested historical core. Do not use a modern podcast or retelling as proof of precise exchanges; do not assume attendant's exact legal status. If earliest source unresolved, label as tradition. Other leadership narratives (returning taxes, Saladin's estate) remain separately auditable, not proof every ruler acted this way.
+
+### Systems inference: freedom is the outcome, not the count of good intentions
+For a bounded region/time, conceptual bookkeeping: enslaved population at end = prior population + newly enslaved + births into slavery + inward net transfers - manumissions - other releases - exits through death. Death is a population exit, never a liberation success. Net inward transfers at one regional level must cancel at a properly defined whole-system boundary; trade redistributes and may stimulate new capture. Emancipation financing can increase demand for replacement labor or incentivize new supply if entry remains profitable. To test the transition thesis, estimate actual entry versus just emancipatory intent; track proportion emancipated, post-release livelihood/security, forced recapture, and whether economic and legal changes shut down entry. Do not claim mathematical inevitability from existence of exit rules; no historical parameter estimates supplied here.
+
+**Research priority:** earliest texts and competing interpretation; documented histories of people enslaved, gender/consent, court/market records and abolition mechanisms; then comparative matrix with consistent dimensions. No defense of contemporary human ownership, coerced labor or sexual exploitation. Liberatory norms deserve clear explanation; actual victims and continued historical slavery deserve equal factual attention.
