@@ -1,4 +1,10 @@
 verse_id	roles	domains	working_gloss
+2:168	permission,duty,prohibition	food,faith	Humanity invited to eat from lawful wholesome provision on earth and avoid Satan's steps.
+2:169	warning	faith,knowledge	Satan urges evil, indecency and attributing to God what one does not know.
+2:170	critique,question	knowledge,faith	Unquestioning adherence to ancestral ways challenged when they lack understanding and guidance.
+2:171	parable,critique	knowledge,faith	Image of calling to those who hear only calls; rejection and failure to understand. Not a claim about disability or morality.
+2:172	duty,permission	food,faith,worship	Believers told to eat wholesome provision and thank God if worshipping Him.
+2:173	prohibition,exception	food,care,mercy	Carrion, blood, pork and food dedicated to other than God forbidden; no sin in compulsion without seeking or exceeding bounds.
 2:177	virtue,duty	faith,worship,care,freedom,covenants	Righteousness includes belief, giving loved wealth to specified vulnerable groups and for emancipation, prayer, zakat, keeping commitments and endurance.
 2:183	duty,purpose	worship,accountability	Fasting prescribed as for earlier communities; stated purpose is taqwa.
 2:184	exception,duty	worship,care	Counted days; illness/travel makeup and feeding provision, whose scope and relation to 185 need review.
@@ -66,9 +72,36 @@ verse_id	roles	domains	working_gloss
 5:32	narrative,evaluation	life,justice	Decree on Children of Israel: wrongful killing compared to killing all people, saving life to saving all; explicit murder/corruption qualification and preceding Cain-Abel narrative.
 5:45	narrative,permission	justice,mercy,life	Retaliation provisions prescribed to them in Torah context; remission as charity/expiation; broader scope needs review.
 5:48	duty,theology	conscience,justice,faith	Revelation confirms and oversees prior scripture; judge by God's revelation, distinct law/path, divine test, compete in good; final resolution belongs to God.
+5:87	prohibition	food,faith,justice	Believers must not make forbidden the good things God has made lawful or transgress; God dislikes transgression.
+5:88	permission,duty	food,faith	Eat lawful wholesome provision and remain mindful of God.
+5:89	accountability,duty,permission,exception	covenants,care,freedom,worship	Idle versus deliberate oaths distinguished; expiation through feeding ten needy people from ordinary household food, clothing them, or emancipation; if unable, three days fasting; guard oaths.
 5:90	prohibition	intoxicants,gambling,faith	Avoid intoxicants, gambling, cult stones and divining arrows described as defiling satanic work.
 5:91	purpose,prohibition	intoxicants,gambling,conflict,worship	Hostility, hatred and obstruction of remembrance/prayer named as harms of intoxicants and gambling; call to desist.
+5:92	duty,warning	faith,governance	Obey God and Messenger, beware; if turning away, Messenger's stated duty is clear conveyance. Scope read alongside 4:59.
+5:93	exception,virtue	food,faith,accountability	No blame for what was consumed under the stated faith, mindfulness and good-action conditions; classical prior-consumption reading to compare with 5:90–91.
+5:94	test,warning	animals,worship,accountability	Accessible game described as a test of reverence for God unseen; warning against transgressing afterward.
+5:95	prohibition,duty,condition	animals,worship,justice,care	No killing game in consecration; deliberate violation carries compensation corresponding to livestock judged by two equitable persons, offering, feeding or equivalent fasting; scope and legal calculation need review.
+5:96	permission,prohibition,condition	food,animals,worship	Sea game and its food allowed for residents/travelers; land game forbidden while consecrated; divine accountability.
 6:38	theology,description	animals,faith	Land creatures and birds described as communities like humans, ultimately gathered to their Lord; not a slaughter statute.
+6:118	duty,permission	food,faith	Eat from that over which God's name is mentioned, in context of faith in His signs.
+6:119	question,exception,warning	food,knowledge,care	Challenges avoidance of foods over which God is named; restrictions detailed with necessity exception; warns against desires unsupported by knowledge.
+6:120	prohibition,warning	accountability,faith	Leave overt and hidden wrongdoing; acts subject to recompense.
+6:121	prohibition,warning	food,faith	Do not eat that over which God's name has not been mentioned; identifies disobedience and polemical context; scope and omission cases require legal review.
+6:136	narrative,critique	food,wealth,faith	Criticizes unequal apportionment of crops/livestock between God and associated partners in described practices.
+6:137	narrative,warning	life,care,faith	Associates said to have made child-killing appealing and obscured religion; rejects fabrication; historical details require independent evidence.
+6:138	narrative,critique	food,animals,knowledge	Describes invented crop/livestock restrictions, restricted beneficiaries and invocation practices falsely attributed to God.
+6:139	narrative,critique	food,gender,knowledge	Describes invented sex-specific food restrictions and differing treatment of stillborn animals; condemnation of assertions.
+6:140	evaluation,warning	life,food,knowledge	Condemns child-killing through ignorance and falsely forbidding divine provision.
+6:141	description,permission,duty,prohibition	food,wealth,care,animals	God provides diverse crops; eat their fruit, render its due at harvest, avoid excess. Scope of harvest due contested.
+6:142	description,permission,prohibition	food,animals,faith	Livestock of different uses provided; eat from provision and avoid Satan's steps.
+6:143	question,critique	food,animals,knowledge	Challenges whether claimed sheep/goat restrictions attach to sexes or womb contents; demand knowledge if truthful.
+6:144	question,critique	food,animals,knowledge	Parallel question on camels/cattle; demands basis for attributed divine restrictions; condemns invention that misleads.
+6:145	prohibition,exception	food,care,mercy	In revealed dietary formulation, carrion, spilled blood, pork and dedication to other than God listed; necessity exception bounded by not seeking/exceeding.
+6:146	narrative,context	food,conscience,faith	Describes distinct restrictions on Jews, including specific animal/fat categories and exceptions; explicit theological explanation, not authority for stereotyping Jews.
+6:147	theology,warning	mercy,accountability	God's expansive mercy and unavoidable consequence for wrongdoing affirmed in reply to rejection.
+6:148	narrative,question,critique	knowledge,accountability,faith	Rejects appeal to divine will as justification for association and invented restrictions; challenges conjecture with demand for knowledge.
+6:149	theology	faith,knowledge	Conclusive argument belongs to God; could have guided everyone.
+6:150	duty,prohibition,question	food,knowledge,faith	Demand witnesses for purported divine restrictions; decline to attest alongside unsupported witnesses or follow desires.
 6:151	prohibition,duty,purpose	faith,family,life,justice	No partners with God; kindness to parents; no killing offspring from poverty, no approaching open/hidden indecency or wrongful killing; reason.
 6:152	prohibition,duty,exception	care,wealth,justice,covenants	Orphan property protected except beneficial use until maturity; fair measure, no burden beyond capacity, justice even for kin, honor God's covenant.
 6:153	duty,prohibition	faith,accountability	Follow God's straight path, not dividing paths; stated orientation toward taqwa.
@@ -82,6 +115,12 @@ verse_id	roles	domains	working_gloss
 16:95	prohibition,evaluation	covenants,wealth	Do not exchange God's covenant for small gain; what is with God better.
 16:96	assurance	accountability,faith	Human possessions pass away, divine reward endures; patience rewarded.
 16:97	assurance,virtue	gender,faith,accountability	Believing men and women who do good promised good life and reward; not equalization of every legal rule.
+16:114	permission,duty	food,faith	Eat lawful wholesome provision and be grateful for God's favor.
+16:115	prohibition,exception	food,care,mercy	Comparable dietary prohibitions and compulsion exception with limits; forgiveness and mercy.
+16:116	prohibition,warning	food,knowledge,faith	Do not invent lawful/unlawful declarations falsely attributed to God.
+16:117	warning	accountability	Brief worldly benefit contrasted with painful consequence of preceding fabrication.
+16:118	narrative,context	food,conscience	References earlier account of Jewish dietary restrictions and divine justice; see 6:146, avoid generalization beyond text.
+16:119	assurance,condition	mercy,accountability	For wrongdoing in ignorance, subsequent repentance and repair linked to forgiveness and mercy.
 17:22	prohibition,warning	faith,accountability	Do not set up a deity beside God; warning of disgrace and abandonment.
 24:33	duty,condition,prohibition	family,freedom,wealth,gender	Chastity while unable to marry; contract of emancipation if good known and grant wealth; no forcing enslaved girls into prostitution for gain; full slavery and consent context required.
 25:63	virtue	dignity,conflict	Servants of the Merciful walk humbly and answer ignorant address with peace.
@@ -130,6 +169,42 @@ verse_id	roles	domains	working_gloss
 60:8	permission,virtue	conscience,justice,mercy	God does not forbid kindness and equity toward those who did not fight over religion or expel believers.
 60:9	prohibition,condition	conscience,conflict	Restriction on allegiance to those who fought over religion, expelled or aided expulsion; meaning of tawalla and scope review.
 65:4	duty,condition,controversy	family,gender,care	Divorce waiting periods for menopause, those who have not menstruated, and pregnancy; classical minor-marriage readings and modern alternatives require direct review, not proof of marriage eligibility or age.
+83:1	warning	wealth,justice	Condemnation of short-measuring traders.
+83:2	description	wealth,justice	They demand full measure when receiving from others.
+83:3	description	wealth,justice	They diminish what they measure or weigh for others.
+83:4	question,warning	accountability	Challenges whether such traders expect resurrection.
+83:5	context	accountability	Resurrection tied to a momentous day.
+83:6	theology	accountability,faith	Humanity stands before the Lord of worlds.
+83:7	warning,theology	accountability	Record of wrongdoers in Sijjin; exact meaning debated.
+83:8	question	knowledge,accountability	Invites reflection on Sijjin.
+83:9	description	accountability	A recorded/inscribed register described.
+83:10	warning	accountability,faith	Condemnation on that day of deniers.
+83:11	description	accountability,faith	Identifies denial of the Day of Recompense.
+83:12	evaluation	accountability,justice	Text links denial here to sinful transgression; not a license to assign individual motives.
+83:13	description,critique	knowledge,faith	Revelation dismissed as tales of earlier peoples.
+83:14	evaluation	accountability	Deeds described as leaving a covering on hearts; theological moral formation, not clinical mechanism.
+83:15	warning	faith,accountability	Veiling from their Lord on that day.
+83:16	warning	accountability	Eschatological punishment.
+83:17	warning	accountability	Confrontation with what they denied.
+83:18	assurance,theology	accountability	Record of righteous people in Illiyyin; meaning review.
+83:19	question	knowledge,accountability	Invites reflection on Illiyyin.
+83:20	description	accountability	Inscribed register.
+83:21	description	accountability,faith	Those brought near witness it.
+83:22	assurance	faith,accountability	Righteous people described in bliss.
+83:23	description	faith	Image of looking from couches.
+83:24	description	faith	Joy recognizable in their faces.
+83:25	description	faith	Sealed pure drink imagery in afterlife.
+83:26	virtue,description	faith,accountability	Musk seal imagery and exhortation to compete toward that reward, not a worldly intoxicant permission.
+83:27	description	faith	Drink mixed with Tasnim.
+83:28	description	faith	Spring from which those brought near drink.
+83:29	narrative,critique	dignity,faith	Wrongdoers described mocking believers.
+83:30	narrative	dignity	Derisive signaling when passing them.
+83:31	narrative	dignity	Returning to household amused in context of mockery.
+83:32	narrative	dignity,faith	Mockers accuse believers of being astray.
+83:33	critique	governance,dignity	Mockers were not appointed guardians over believers.
+83:34	description	faith,accountability	Eschatological reversal of mockery; not a directive to ridicule people in this life.
+83:35	description	faith	Afterlife image of looking from couches.
+83:36	question,accountability	justice,accountability	Question of recompense for conduct.
 90:1	oath	faith	Oath by the city, opening the passage.
 90:2	context	faith	Prophet's relation to city; meaning of hill disputed.
 90:3	oath	family,faith	Oath by parent and offspring.
@@ -150,6 +225,72 @@ verse_id	roles	domains	working_gloss
 90:18	assurance	faith,accountability	Such people identified with right-hand company.
 90:19	warning	faith,accountability	Rejection of signs associated with left-hand company.
 90:20	warning	accountability	Enclosing fire described as consequence.
+93:1	oath	faith	Oath by morning brightness.
+93:2	oath	faith	Oath by still night.
+93:3	assurance	faith,mercy	Prophet reassured that his Lord has not abandoned or despised him.
+93:4	assurance	faith,accountability	Later/Hereafter better than earlier life; translation/context review.
+93:5	assurance	faith,mercy	Promise of divine giving and satisfaction to Prophet.
+93:6	narrative	care,mercy	Recalls orphanhood and shelter granted.
+93:7	narrative	faith,knowledge	Recalls being without guidance/way and guided; Arabic scope review.
+93:8	narrative	care,wealth	Recalls need and sufficiency granted.
+93:9	prohibition	care,dignity	Do not oppress the orphan.
+93:10	prohibition	care,dignity	Do not rebuke the petitioner/seeker; scope review.
+93:11	duty	faith,gratitude	Speak of the Lord's favor.
+94:1	question,assurance	faith,mercy	Recalls expansion/relief of Prophet's breast.
+94:2	assurance	faith,mercy	Burden lifted.
+94:3	description	faith	Burden characterized as weighing on the back.
+94:4	assurance	faith,dignity	Prophet's remembrance raised.
+94:5	assurance	mercy,faith	Ease with hardship.
+94:6	assurance	mercy,faith	Reiterates ease with hardship; not guaranteed material success on demand.
+94:7	duty	worship,faith	Upon finishing, exert effort; interpretation of activity and sequence pending.
+94:8	duty	worship,faith	Direct longing toward the Lord.
+95:1	oath	faith,food	Oath by fig and olive; no dietary command.
+95:2	oath	faith	Oath by Mount Sinai.
+95:3	oath	faith,life	Oath by secure city.
+95:4	theology	dignity,faith	Human created in excellent form/constitution.
+95:5	theology,warning	accountability	Return to lowest condition; interpretations include aging or eschatology.
+95:6	exception,assurance	faith,accountability	Those believing and acting righteously receive unfailing reward.
+95:7	question	accountability,faith	Challenges denial of recompense afterward.
+95:8	question,theology	justice,faith	God affirmed as wisest/most just of judges.
+96:1	duty	knowledge,faith	Read/recite in the name of creating Lord; iqra semantic scope and traditional first-revelation chronology require distinction.
+96:2	theology	faith	Human created from alaq; lexical review; no automatic modern scientific claim.
+96:3	duty,theology	knowledge,faith	Repeat read/recite; Lord most generous.
+96:4	description,theology	knowledge,faith	God taught by the pen.
+96:5	description,theology	knowledge,faith	God taught humanity what it did not know.
+96:6	evaluation,warning	accountability,governance	Human beings transgress.
+96:7	purpose,description	accountability,wealth	Text connects transgression with perceiving oneself as self-sufficient.
+96:8	theology,warning	accountability,faith	Return to the Lord.
+96:9	question,critique	conscience,governance	Challenges one who forbids another.
+96:10	context	worship,conscience	Specifies servant when praying.
+96:11	question	faith,conscience	Asks if the person is upon guidance; pronoun/context review.
+96:12	question	faith,accountability	Or enjoins mindfulness; context dependent.
+96:13	question,critique	faith,accountability	Asks about denial and turning away.
+96:14	question,warning	accountability	Does the prohibiting person not know God sees?
+96:15	warning	accountability	Divine warning if he does not desist.
+96:16	description	accountability,knowledge	Lying, sinful forelock imagery.
+96:17	challenge	governance,accountability	Let him summon his assembly; contextual challenge, not a human instruction to confront others.
+96:18	theology,warning	accountability	Divine response invokes guardians/angels of punishment.
+96:19	prohibition,duty	conscience,worship,faith	Do not obey that prohibiting person; prostrate and draw near.
+102:1	critique,warning	wealth,accountability	Competition in increase distracts.
+102:2	context,warning	accountability	Distraction continues until visiting graves; mortality context.
+102:3	warning	accountability	People will come to know.
+102:4	warning	accountability	Repetition intensifies warning.
+102:5	question,knowledge	knowledge,accountability	Knowledge of certainty invoked; rhetorical conditional.
+102:6	warning	accountability	Seeing hellfire warned.
+102:7	warning	accountability	Seeing it with certain sight.
+102:8	warning	accountability,wealth	Questioning about favors/blessings on that day.
+103:1	oath	faith	Oath by time/afternoon; interpretation review.
+103:2	evaluation	accountability	Humanity described as in loss.
+103:3	exception,virtue	faith,knowledge,accountability	Exception for faith, righteous action, mutual exhortation to truth and patience.
+104:1	warning	dignity,knowledge	Condemns slanderous/mockery speech; hamaza/lumaza nuances pending.
+104:2	description	wealth,accountability	Describes accumulation and counting wealth in context of preceding condemnation.
+104:3	critique	wealth,accountability	Criticizes assumption that wealth makes one immortal.
+104:4	warning	accountability	Warns of being cast into the Crusher.
+104:5	question	knowledge,accountability	Invites understanding of the Crusher.
+104:6	warning	accountability	Describes kindled divine fire.
+104:7	description	accountability	Fire reaches hearts.
+104:8	description	accountability	It is closed over them.
+104:9	description	accountability	Extended columns imagery; alternative glosses review.
 107:1	question,warning	faith,accountability	Question about the one denying din/recompense.
 107:2	description,warning	care,dignity	Denier characterized by repulsing orphan.
 107:3	description,warning	care	Failure to encourage feeding the poor.
@@ -157,3 +298,7 @@ verse_id	roles	domains	working_gloss
 107:5	description,warning	worship	Neglectful of their prayer.
 107:6	description,warning	worship,accountability	Showiness/performative conduct.
 107:7	description,warning	care,dignity	Withholding maun (ordinary assistance or goods; scope review).
+112:1	theology,duty	faith	Declare that God is one.
+112:2	theology	faith	God is al-Samad; self-sufficiency/refuge senses require lexical and theological comparison.
+112:3	theology	faith	God neither begets nor is begotten.
+112:4	theology	faith	None comparable to Him.
