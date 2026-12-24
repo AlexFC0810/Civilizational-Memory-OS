@@ -46,7 +46,7 @@ These counts have *different semantic coverage*; root counts are not direct comp
 - **005: Historical practice.** Prophetic and Abbasid/other Golden Ages, wudu/water quality and drinking-water history. The widespread 'everyone drank alcohol because water was undrinkable' tale is geographically/temporally overbroad: https://academic.oup.com/shm/article-abstract/33/3/683/5237763 ; https://www.sciencedirect.com/science/article/pii/S0304387824000920
 
 ## Researcher and book reference backlog
-Karen Armstrong; **Garry Wills** (not Gary Willis); Joshua Little. Distinguish scholarly findings from biography and personal advocacy. In particular, do not publish the claim that Little previously was an Islamophobe or used Aisha-related smears until verifiable primary evidence establishes the history.
+Karen Armstrong; **Garry Wills** (not Gary Willis); Joshua Little. Distinguish scholarly findings from biography and personal advocacy. Little's self-authored [28 October 2022 essay](https://islamicorigins.com/why-i-studied-the-aisha-hadith/) now directly establishes that he abandoned his earlier Islamophobia/New Atheism and had used the marital-age report polemically before his academic work. Treat biography as context, not evidence that his thesis is necessarily correct. The historical dossier remains separately gated.
 
 ## Compounding architecture
 - **Memory / trusted claims:** this repository, using its existing source ledgers, truth-court, agent rules.
@@ -74,3 +74,6 @@ A publicly accessible, mobile-readable page with Arabic primary excerpts, clear 
 ## Translation Lab milestone (2026-10-14)
 
 The first *complete draft* pilot now exists: [Al-Fātiḥa 1:1–7 working translation and Arabic notes](AL_FATIHA_DRAFT_V0_2.md), with [independent review/benchmark gate](TRANSLATION_BENCHMARK_PROTOCOL.md). It explicitly documents divine mercy terminology, 1:4 `māliki/maliki` qirāʾāt, 1:7 participle and group-identity attribution risks, and differing verse-numbering conventions. Its current approval status remains **draft/unreviewed**, not a published replacement for existing translations. Initial Arabic transcriptions have been checked against Quran.com and the Quranic Arabic Corpus but are **not yet** locked to a downloaded, licensed, hashed source edition. Owner: [issue #109](https://github.com/AlexFC0810/Civilizational-Memory-OS/issues/109).
+
+## Foundational synthesis workstream (2026-12-23)
+[One God, no competing absolutes](FOUNDATIONS_TAWHID_AND_ACCOUNTABILITY.md) is the private chapter prototype, founder epiphany log and source map connecting Tawhid, anti-idolatry, Iqra, Malcolm X's Hajj, salience of belief, institutions and divine accountability. Use existing evidence cards and the Digital House of Wisdom Steward; do not create an independent claim authority or duplicate the book. Preserve open comparative violence and causal hypotheses as such. The book's owner-facing charter is in Truth & Peace Engine. Work under #107 and only promote claims through existing review.
