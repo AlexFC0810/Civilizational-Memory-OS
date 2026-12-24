@@ -1,4 +1,4 @@
-# Quranic moral and normative atlas — v0.2
+# Quranic moral and normative atlas — v0.3
 2026-12-24 | Research workbench, not a new canon, fatwa, completed translation or approved publication. Owners [#107](https://github.com/AlexFC0810/Civilizational-Memory-OS/issues/107) (atlas) and [#109](https://github.com/AlexFC0810/Civilizational-Memory-OS/issues/109) (Arabic source/translation).
 Parent: [research charter](../RESEARCH_CHARTER.md), [method/pilot](../RESEARCH_METHOD_AND_NORMATIVE_INVENTORY_PILOT.md), [book blueprint](../CIVILIZATIONAL_OPERATING_SYSTEM_BOOK_BLUEPRINT.md). This is the shared verse-address layer for all existing research; existing claim IDs and source ledgers remain authoritative.
 
@@ -14,19 +14,20 @@ Parent: [research charter](../RESEARCH_CHARTER.md), [method/pilot](../RESEARCH_M
 | Measure | Current |
 |---|---:|
 | Numbered verse address inventory | 6,236 / 6,236 |
-| New draft verse-level working synopses | 158 |
+| New draft verse-level working synopses | 303 |
 | Prior 17:23–39 normative pilot | 17 |
-| Total normative verse-level draft coverage | 175 / 6,236 (2.81%) |
+| Total normative verse-level draft coverage | 320 / 6,236 (5.13%) |
 | Al-Fatiha translation pilot only (separate) | 7 |
-| Addresses not yet given either draft | 6,054 |
+| Addresses not yet given either draft | 5,909 |
 | Lexical discovery cues found (nonexclusive) | 3,921 |
+| Fully drafted surahs (verse synopsis level) | 12 |
 | Independently adjudicated normative segments | 0 in this atlas release |
 
 [Draft verse records](draft-verse-records.tsv) contain one verse-address synopsis per new row, multiple role/domain tags, and explicit uncertainty where obvious. They are **not** exhaustive multi-segment extraction, legal rulings, or peer-reviewed exegesis. Long verses require multiple segment IDs in the next pass. [Coverage index](coverage-index.json) stores all addresses compactly as 114 arrays with per-verse status and bit mask. [Build/validate script](build-coverage.py) verifies exact source hashes, metadata counts, addresses, uniqueness, and generates the index. Run:
 ```sh
 python build-coverage.py --xml /path/to/pinned.xml --metadata /path/to/pinned-metadata.xml --output coverage-index.json
 ```
-The lexical cues are crude normalized literal substring discovery, not root counts, morphology or classifications. A hit can be irrelevant; no hit can be normatively rich. No percentage of relevant verses or divine priorities can be inferred. Every address remains in the sequential reading queue.
+The lexical cues are crude normalized literal substring discovery, not root counts, morphology or classifications. A hit can be irrelevant; no hit can be normatively rich. No percentage of relevant verses or divine priorities can be inferred. Every address remains in the sequential reading queue. **Empirical check:** 99 of the 320 draft-covered addresses have no lexical cue; these cues cannot substitute for sequential reading. Complete draft-synopsis surahs: 49, 83, 90, 93, 94, 95, 96, 102, 103, 104, 107, 112. v0.3 adds 145 new rows, including nine complete surahs and dietary/permission passages. [Segment pilot and authority boundaries](SEGMENT_PILOT_AND_AUTHORITY_BOUNDARIES.md) illustrates why verse-level summaries are insufficient.
 
 ## Discovery taxonomy — expand, do not force into mutually exclusive bins
 1. Divine unity, attributes, purpose, worship, prayer, gratitude, repentance, afterlife, taqwa.
@@ -58,6 +59,11 @@ Norm-segment schema for future reviewed layer: verse:ordinal; source hash; surah
 | Mercy includes proportionate responses and possibility of return | [25:68–71](https://quran.com/25/68-71), 5:45 in Torah context, 49:9–10. Severe accountability alongside repentance and restoration. | Distinguish God's judgment from criminal justice; avoid simplistic fear-only or permissiveness-only readings. |
 | A coherent ethic across passages is testable | [6:151–153](https://quran.com/6/151-153), 17:22–39, 31:12–19, 16:90–97. Tawhid, parents, life, property, truthful judgment, restraint and humility recur in different presentations. | Search entire corpus for recurrence, contradictions, contextual scope and exceptions before naming an exhaustive moral kernel. |
 
+| **Divine boundary on declaring boundaries** | [5:87](https://quran.com/5/87), [16:116](https://quran.com/16/116), 6:143–150, 2:169. | Distinguish God's prohibition from human legal judgment and prudent regulation; test against full Quran and interpretive traditions. |
+| **Justice under role reversal** | [83:1–6](https://quran.com/83/1-6), 4:135, 5:8. | Measure whether identical standards are applied when buyer becomes seller or ally becomes opponent. |
+| **Power can erode felt dependence** | [96:6–8](https://quran.com/96/6-8), 102, 104. | Investigate whether wealth, status and power weaken accountability, and whether independent checks counter this; textual warning, not established causal law. |
+| **Remembering vulnerability as a basis for care** | [93:6–11](https://quran.com/93/6-11), 90:13–16, 107. | Care for orphan and petitioner, generosity and gratitude; test historical institutions and avoid projecting universal narrative-to-law inferences. |
+
 ## Connect to research already owned
 | Atlas topic | Existing owning record |
 |---|---|
@@ -78,4 +84,4 @@ Norm-segment schema for future reviewed layer: verse:ordinal; source hash; surah
 - Build creator export only after source IDs and approval gates are wired. Public-facing chapters lead with plain-language strongest defensible synthesis; private/research layer includes full uncertainty. No autonomous publication.
 
 ## Acceptance test
-Complete address enumeration is proven, complete normative analysis is not. Atlas completion requires every verse reviewed for all segment roles, including no-direct-norm/context decisions; every relevant segment linked to exact edition, context and interpretation, exceptions and countertexts; independent coverage reconciliation and human specialist review. Each empirical/history claim needs its own evidence, rather than inheriting Quranic authority. Preserve falsification, correction, and ownership in existing issues. No new canonical claim promotion.
+Complete address enumeration is proven, complete normative analysis is not. v0.3 segment examples remain first-pass research, not independently adjudicated records. Atlas completion requires every verse reviewed for all segment roles, including no-direct-norm/context decisions; every relevant segment linked to exact edition, context and interpretation, exceptions and countertexts; independent coverage reconciliation and human specialist review. Each empirical/history claim needs its own evidence, rather than inheriting Quranic authority. Preserve falsification, correction, and ownership in existing issues. No new canonical claim promotion.
