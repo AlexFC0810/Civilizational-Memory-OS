@@ -216,7 +216,7 @@ The synthesis should not be "Western academia says." The synthesis should be:
 
 **Claim:** Many Islamic moral limits can be framed as protection from predictable harms at social scale: alcohol abuse, gambling losses, loneliness, family breakdown, commodification, debt pressure, and anxiety.
 
-**Status:** Needs modern data proof cards.
+**Status:** Initial reported-source research packet now exists (2026-12-24): [Alcohol, gambling and civilizational externalities](../initiatives/islam-from-first-principles/ALCOHOL_GAMBLING_CIVILIZATIONAL_EXTERNALITIES.md). 13 quantitative records with definitions, source links, policy outcomes and adverse-evidence boundaries. WHO/GREO revenue estimate reconciliation, raw-data reproduction, formal proof cards and claim adjudication remain open; no new canonical claim or publication clearance. Other domains still need evidence.
 
 **Evidence targets:**
 
