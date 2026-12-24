@@ -1,0 +1,81 @@
+# Quranic moral and normative atlas — v0.2
+2026-12-24 | Research workbench, not a new canon, fatwa, completed translation or approved publication. Owners [#107](https://github.com/AlexFC0810/Civilizational-Memory-OS/issues/107) (atlas) and [#109](https://github.com/AlexFC0810/Civilizational-Memory-OS/issues/109) (Arabic source/translation).
+Parent: [research charter](../RESEARCH_CHARTER.md), [method/pilot](../RESEARCH_METHOD_AND_NORMATIVE_INVENTORY_PILOT.md), [book blueprint](../CIVILIZATIONAL_OPERATING_SYSTEM_BOOK_BLUEPRINT.md). This is the shared verse-address layer for all existing research; existing claim IDs and source ledgers remain authoritative.
+
+## Source lock — actual retrieval receipt
+- Official [Tanzil download](https://tanzil.net/download/), Uthmani v1.1, XML, optional marks, sajdah, rub, tatweel and sequential tanween unchecked. Downloaded via the offered form and accepted [verbatim-use terms](https://tanzil.net/docs/text_license).
+- [Exact official request](https://tanzil.net/pub/download/index.php?quranType=uthmani&outType=xml&agree=true) returned HTTP 200, 1,516,178 bytes, SHA-256 `203f0f1bf3158b1e5be4ab9f8f6870e570aab6d9a626fe6192a70b75d4afe0fd`.
+- Independently retrieved previously pinned mirror blob `779fdb756c3db23faa637baabe680d87bd61b0c1` from pakoramaster/quran-reader, as recorded in source-lock PR #120. Byte-by-byte comparison via cmp succeeded; parsed verse text also matched at every address. Official full-marks XML variant was separately retrieved (1,541,387 bytes, SHA-256 `8c5aeae20363a98f6963720d29fce040ca8b56a8e75f8b564c257fce7f6d0417`); 4,213 of 6,236 verse strings differed from selected option set, demonstrating why export options matter.
+- Independently downloaded [official metadata XML](https://tanzil.net/res/text/metadata/quran-data.xml), 77,234 bytes, SHA-256 `8867c1d88191472adec9db694b3cd9f135b1a2ef580574d32cf888dcb22c5c7a`. Validated contiguous index 1–114 and each surah's verse count and contiguous individual verse IDs. 6,236 numbered verses. Non-numbered basmalas, orthographic variants and alternate qira'at/numbering are not counted as extra verses or resolved by the hash.
+- Attribution: **Tanzil Quran Text (Uthmani, Version 1.1), Copyright (C) 2007–2026 Tanzil Project. CC BY 3.0; additional Tanzil terms require verbatim redistribution, attribution, link to https://tanzil.net/ and copyright notice.** Raw XML is not redistributed in this repository. Derived index contains verse IDs, status and internal lexical-cue flags only; glosses are original working English synopses, not a translation edition. Do not publish altered Arabic normalized strings.
+- This establishes the exact official digital edition, not independent historical manuscript preservation or evaluation of every recitation. Source upgrade must be versioned, diffed and approved rather than silently replacing the pin.
+
+## Actual coverage
+| Measure | Current |
+|---|---:|
+| Numbered verse address inventory | 6,236 / 6,236 |
+| New draft verse-level working synopses | 158 |
+| Prior 17:23–39 normative pilot | 17 |
+| Total normative verse-level draft coverage | 175 / 6,236 (2.81%) |
+| Al-Fatiha translation pilot only (separate) | 7 |
+| Addresses not yet given either draft | 6,054 |
+| Lexical discovery cues found (nonexclusive) | 3,921 |
+| Independently adjudicated normative segments | 0 in this atlas release |
+
+[Draft verse records](draft-verse-records.tsv) contain one verse-address synopsis per new row, multiple role/domain tags, and explicit uncertainty where obvious. They are **not** exhaustive multi-segment extraction, legal rulings, or peer-reviewed exegesis. Long verses require multiple segment IDs in the next pass. [Coverage index](coverage-index.json) stores all addresses compactly as 114 arrays with per-verse status and bit mask. [Build/validate script](build-coverage.py) verifies exact source hashes, metadata counts, addresses, uniqueness, and generates the index. Run:
+```sh
+python build-coverage.py --xml /path/to/pinned.xml --metadata /path/to/pinned-metadata.xml --output coverage-index.json
+```
+The lexical cues are crude normalized literal substring discovery, not root counts, morphology or classifications. A hit can be irrelevant; no hit can be normatively rich. No percentage of relevant verses or divine priorities can be inferred. Every address remains in the sequential reading queue.
+
+## Discovery taxonomy — expand, do not force into mutually exclusive bins
+1. Divine unity, attributes, purpose, worship, prayer, gratitude, repentance, afterlife, taqwa.
+2. Human worth, identity, race/tribe, humility, kindness, dignity, privacy and speech.
+3. Life, bodily integrity, consent, protection of children, parents, disability and dependency.
+4. Marriage, family, sexual ethics, inheritance, women's property, divorce, maintenance.
+5. Wealth, stewardship, trade, debt, riba, charity, zakat, public revenues, anti-exploitation.
+6. Knowledge, truthful testimony, inquiry, rumor, uncertainty, reason, correction.
+7. Justice, authority, adjudication, consultation, contracts, retaliation, forgiveness, proportionality.
+8. Conscience, religious diversity, noncoercion, plural communities and their boundaries.
+9. Conflict, peace, treaties, protection, reconciliation and lawful limits; interpret in full context.
+10. Food, animals, creation, agriculture, waste, balance, environmental stewardship.
+11. Intoxicants, gambling, temptation, harmful conduct, other explicitly forbidden and permitted acts.
+12. Historical/narrative examples, wisdom stories, parables, spiritual ideals, warnings, permissions and exceptions.
+
+Norm-segment schema for future reviewed layer: verse:ordinal; source hash; surah/adjacent context; Arabic span offset or exact cited wording; original working gloss; speaker/addressee; type (command, prohibition, permission, entitlement, exception, condition, rationale, praise, warning, description, narrative, theology, parable); topic(s); textual scope; explicit versus inferred purpose; alternate reading; tafsir/grammar sources/edition; normative strength and disputes; crosslinks; affected parties; approval state; reviewer/date. One verse may have multiple divergent roles. The outline is an editorial device, not a claim that God provided this taxonomy. No flattening of narrative into statute or of moral obligations into coercive government law.
+
+## Emergent syntheses (candidate chapter ideas, not new doctrines)
+| Insight | Textual conjunction | Research test |
+|---|---|---|
+| Justice is tested when it costs us | [4:135](https://quran.com/4/135) against self/kin, rich/poor; [5:8](https://quran.com/5/8) against hatred; [6:152](https://quran.com/6/152) fair testimony even toward kin. | Compare impartial adjudication, conflicts-of-interest controls, treatment of opponents; examine unequal provisions rather than ignoring them. |
+| Compassion without humiliation | [2:262–264](https://quran.com/2/262-264), [2:267–273](https://quran.com/2/267-273), [17:28](https://quran.com/17/28), 4:8. Giving, quality, speech, and hidden need are treated together. | Recipient autonomy, privacy, shame, administrative burden, actual access; measure lived impact rather than dollars only. |
+| Conscience and evidence are complementary | [2:279–283](https://quran.com/2/279-283), 4:58, 17:36. Principal protection, debtor relief, documentation, witnesses, trust and divine accountability occur together. | Compare modern credit safeguards and debt distress; distinguish riba and other financing interpretations. Test whether trust and transparent records reduce abuse. |
+| A boundary does not cancel kindness | [31:13–15](https://quran.com/31/13-15), [60:8–9](https://quran.com/60/8-9), 5:8, 2:256. Reject a conviction/pressure while maintaining obligations of care and justice. | Read conflicting doctrines and covenant/war texts; comparative freedom of conscience and minority protections. |
+| The epistemic cost of misinformation is human harm | [49:6](https://quran.com/49/6), 49:11–12, 17:36. Verification precedes action on a report; avoid suspicion, spying, ridicule and backbiting. | Trace harmful rumors and source independence; design correction and appeal. Applies to claims favoring Islam as well as those against it. |
+| Worship and social conduct belong together | [2:177](https://quran.com/2/177), [107](https://quran.com/107), 25:63–77. Prayer is not removed; showmanship, neglect and withholding aid are confronted. | Reuse Purpose-Integrity and Fruit Test; distinguish moral ideals, historic practice, and actual effects of belief salience. |
+| The Quran joins compassion with costly action | [90:11–17](https://quran.com/90/11-17), 24:33, 4:92, 2:177. Liberation, feeding, patience, mercy, and faith are connected. | Manumission stock-flow: acquisition, births/status, exit mechanisms, actual outcomes and coercion; not a claim of immediate abolition. |
+| Provision, not merely profit | 2:275–280, [59:7](https://quran.com/59/7) states a particular anti-concentration purpose in fay distribution, 4:2–10 protection of estates. | Compare ownership, institutional rules, debt distress and distribution; do not universalize the specific fay rule into one modern tax policy. |
+| Mercy includes proportionate responses and possibility of return | [25:68–71](https://quran.com/25/68-71), 5:45 in Torah context, 49:9–10. Severe accountability alongside repentance and restoration. | Distinguish God's judgment from criminal justice; avoid simplistic fear-only or permissiveness-only readings. |
+| A coherent ethic across passages is testable | [6:151–153](https://quran.com/6/151-153), 17:22–39, 31:12–19, 16:90–97. Tawhid, parents, life, property, truthful judgment, restraint and humility recur in different presentations. | Search entire corpus for recurrence, contradictions, contextual scope and exceptions before naming an exhaustive moral kernel. |
+
+## Connect to research already owned
+| Atlas topic | Existing owning record |
+|---|---|
+| Tawhid, accountability, belief salience, conscience | [Foundations](../FOUNDATIONS_TAWHID_AND_ACCOUNTABILITY.md), [Accountability Beyond Power](../../../canon/ACCOUNTABILITY_BEYOND_POWER.md), [Purpose-Integrity](../PURPOSE_INTEGRITY_AND_QURANIC_MORAL_ARCHITECTURE.md). |
+| Protection of vulnerable people, women, marriage and Aisha | [Aisha dossier](../../../defense-dossiers/001_AISHA_AGE_EVIDENCE_AND_DEFENSE.md), [women/property](../../../source-cards/001_women_property_inheritance.md), [Aisha corrective](../../../canon/AISHA_CORRECTIVE_AND_VULNERABILITY_PRESUMPTION.md). Historical age evidence separate from the normative child-protection case. |
+| Slavery / freedom / consent | [Manumission transition ledger](../../../source-ledgers/islam-slavery-manumission-transition-architecture.md), [non-abolition countercase](../../../source-cards/024_the_non_abolition_of_slavery.md). Do not rename historical chattel slavery as merely employment. |
+| Food, animals, stewardship | [Animal mercy case](../../../source-ledgers/animal-mercy-translation-and-fruit-audit-v0-1.md), [asymmetric power](../../../canon/MERCY_UNDER_ASYMMETRIC_POWER.md). Distinguish textual permission, narrated practice and measured welfare. |
+| Alcohol/gambling and first/second-order consequences | [Externalities dossier](../ALCOHOL_GAMBLING_CIVILIZATIONAL_EXTERNALITIES.md), [Fruit Stack](../../../canon/FRUIT_STACK_AND_COMPARATIVE_HISTORY_METHOD.md). Data claims require denominators, causal designs and policy alternatives. |
+| Trade, waqf, institutions, governance and science | [Golden Ages Atlas](../../../civilizational-memory/islamic-golden-ages/ATLAS_MASTER_SPEC.md), [waqf](../../../source-cards/013_waqf_endowment_engine.md), [financial architecture](../../../civilizational-memory/islamic-golden-ages/FINANCIAL_ARCHITECTURE_AND_WAQF.md), [civilization OS](../../../canon/ISLAMIC_CIVILIZATION_OPERATING_SYSTEM.md). Distinguish ideal from implementation across periods. |
+| Interfaith justice, peace, coercion, power | [Tolerance comparative history](../../../source-cards/008_tolerance_comparative_history.md), [conquest and conversion](../../../source-cards/014_conquest_and_conversion.md), [Medina covenant](../../../source-cards/016_medina_covenant.md), [common covenants](../../../canon/CONCENTRIC_COVENANTS_UMMAH_AND_ABRAHAMIC_COMMONS.md). |
+
+## Queue for the next meaningful proofs
+- Sequential coverage batches: first 1, 2, 4, 5, 6, 9, 16, 17, 24, 31, 33, 49, 55, 60, 65, 76, 83, 90, 96, 107, 112; then all remaining surahs. Complete contiguous passages even if they challenge the project thesis; do not treat priority list as a filter. Each batch must show delta, record all addresses, and add segment-level context and exceptions.
+- High-impact red-team passages: 4:3, 4:24–25, 4:34–35, 4:129, 65:4; 2:178–179, 2:190–193, 5:33–38, 8:39, 9:1–15, 9:29, 47:4; 2:256, 4:137, 10:99, 18:29; 23:5–6, 70:29–30; 2:282 and 4:11–12. Several are already indexed but not adjudicated. Compare original Arabic, independent tafsir traditions, historical law and modern safeguarding; identify harmed parties and serious objections.
+- Halal/haram complete inventory: all explicit permissibility and restriction language, dietary passages 2:168–173, 5:1–5/87–96, 6:118–121/136–150, 16:114–116; exceptions of necessity and warnings against unauthorized prohibitions. Add animal/creation passages 6:38, 16:5–8, 22:36–37, 55:7–9; separate devotional reasons and empirical welfare. Do not call every moral prohibition a statutory crime.
+- Epistemology: 96:1–5, 39:18, 3:190–191, 10:36, 17:36, 49:6–12. Compare Arabic morphology via [Quranic Arabic Corpus](https://corpus.quran.com/), qualified human translations and contextual tafsir; no unverified corpus download/lemma counts.
+- Audit all types: rules, permissions, rights, virtues, stories, prayers, statements of purpose, eschatology and context. Independent second pass and marked disagreements; independent qualified review against original and interpretive alternatives before public use.
+- Build creator export only after source IDs and approval gates are wired. Public-facing chapters lead with plain-language strongest defensible synthesis; private/research layer includes full uncertainty. No autonomous publication.
+
+## Acceptance test
+Complete address enumeration is proven, complete normative analysis is not. Atlas completion requires every verse reviewed for all segment roles, including no-direct-norm/context decisions; every relevant segment linked to exact edition, context and interpretation, exceptions and countertexts; independent coverage reconciliation and human specialist review. Each empirical/history claim needs its own evidence, rather than inheriting Quranic authority. Preserve falsification, correction, and ownership in existing issues. No new canonical claim promotion.
