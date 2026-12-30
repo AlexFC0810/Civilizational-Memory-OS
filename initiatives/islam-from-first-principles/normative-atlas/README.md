@@ -1,5 +1,5 @@
-# Quranic moral and normative atlas — v0.3
-2026-12-24 | Research workbench, not a new canon, fatwa, completed translation or approved publication. Owners [#107](https://github.com/AlexFC0810/Civilizational-Memory-OS/issues/107) (atlas) and [#109](https://github.com/AlexFC0810/Civilizational-Memory-OS/issues/109) (Arabic source/translation).
+# Quranic moral and normative atlas — v0.4
+2026-12-30 | Research workbench, not a new canon, fatwa, completed translation or approved publication. Owners [#107](https://github.com/AlexFC0810/Civilizational-Memory-OS/issues/107) (atlas) and [#109](https://github.com/AlexFC0810/Civilizational-Memory-OS/issues/109) (Arabic source/translation).
 Parent: [research charter](../RESEARCH_CHARTER.md), [method/pilot](../RESEARCH_METHOD_AND_NORMATIVE_INVENTORY_PILOT.md), [book blueprint](../CIVILIZATIONAL_OPERATING_SYSTEM_BOOK_BLUEPRINT.md). This is the shared verse-address layer for all existing research; existing claim IDs and source ledgers remain authoritative.
 
 ## Source lock — actual retrieval receipt
@@ -21,6 +21,9 @@ Parent: [research charter](../RESEARCH_CHARTER.md), [method/pilot](../RESEARCH_M
 | Addresses not yet given either draft | 5,909 |
 | Lexical discovery cues found (nonexclusive) | 3,921 |
 | Fully drafted surahs (verse synopsis level) | 12 |
+| Verse addresses with first-pass atomic segmentation (subset of the 320) | 46 / 6,236 (0.74%) |
+| Draft atomic units | 84 |
+| Arabic display word positions structurally accounted for | 408 |
 | Independently adjudicated normative segments | 0 in this atlas release |
 
 [Draft verse records](draft-verse-records.tsv) contain one verse-address synopsis per new row, multiple role/domain tags, and explicit uncertainty where obvious. They are **not** exhaustive multi-segment extraction, legal rulings, or peer-reviewed exegesis. Long verses require multiple segment IDs in the next pass. [Coverage index](coverage-index.json) stores all addresses compactly as 114 arrays with per-verse status and bit mask. [Build/validate script](build-coverage.py) verifies exact source hashes, metadata counts, addresses, uniqueness, and generates the index. Run:
@@ -28,6 +31,11 @@ Parent: [research charter](../RESEARCH_CHARTER.md), [method/pilot](../RESEARCH_M
 python build-coverage.py --xml /path/to/pinned.xml --metadata /path/to/pinned-metadata.xml --output coverage-index.json
 ```
 The lexical cues are crude normalized literal substring discovery, not root counts, morphology or classifications. A hit can be irrelevant; no hit can be normatively rich. No percentage of relevant verses or divine priorities can be inferred. Every address remains in the sequential reading queue. **Empirical check:** 99 of the 320 draft-covered addresses have no lexical cue; these cues cannot substitute for sequential reading. Complete draft-synopsis surahs: 49, 83, 90, 93, 94, 95, 96, 102, 103, 104, 107, 112. v0.3 adds 145 new rows, including nine complete surahs and dietary/permission passages. [Segment pilot and authority boundaries](SEGMENT_PILOT_AND_AUTHORITY_BOUNDARIES.md) illustrates why verse-level summaries are insufficient.
+
+### v0.4 atomic-depth checkpoint
+[Atomic segment records: Surah 83 and 5:87–96](atomic-segments-83-and-5-87-96.tsv) record 84 provisional units across 46 existing verse synopses. Each has a 1-based inclusive Quranic Arabic Corpus word-span locator, a Quran.com verse reference, scope, function, working gloss, interpretive concern, crosslinks and unadjudicated status. Both Arabic display resources agreed on all 408 word positions; that is locator corroboration, not independent historical witnesses or exegetical agreement. The pinned Tanzil XML could not be retrieved in this session, so these are display-word locators, not verified byte offsets into that pinned file.
+
+[Validation script](validate-segments.py) verified all 46 verse addresses, 84 unique units and a nonoverlapping, gap-free partition of 408 source word positions; five intentionally corrupted variants were correctly rejected. This does not prove exhaustive capture of overlapping semantic functions. Run `python validate-segments.py atomic-segments-83-and-5-87-96.tsv` from this directory. The [segment pilot](SEGMENT_PILOT_AND_AUTHORITY_BOUNDARIES.md) contains the source comparison, six crosslinked synthesis candidates, exact locator approach, and remaining interpretation questions. No new verse synopses were added; the existing coverage index remains unchanged. No candidate was promoted to public-ready status.
 
 ## Discovery taxonomy — expand, do not force into mutually exclusive bins
 1. Divine unity, attributes, purpose, worship, prayer, gratitude, repentance, afterlife, taqwa.
@@ -76,6 +84,7 @@ Norm-segment schema for future reviewed layer: verse:ordinal; source hash; surah
 | Interfaith justice, peace, coercion, power | [Tolerance comparative history](../../../source-cards/008_tolerance_comparative_history.md), [conquest and conversion](../../../source-cards/014_conquest_and_conversion.md), [Medina covenant](../../../source-cards/016_medina_covenant.md), [common covenants](../../../canon/CONCENTRIC_COVENANTS_UMMAH_AND_ABRAHAMIC_COMMONS.md). |
 
 ## Queue for the next meaningful proofs
+- **Immediate v0.4 follow-through:** independently review the first atomic batch; segment 5:1–5 and 7:31–33 with contiguous context and countercases, then 42:13 and 5:48 on continuity and diverse covenants. Keep word coverage, interpretive completeness and scholarly adjudication separate. Use the selected tafsir alongside contrary readings; connect the results to the existing halal/haram, accountability, and interfaith dossiers rather than duplicating their claims.
 - Sequential coverage batches: first 1, 2, 4, 5, 6, 9, 16, 17, 24, 31, 33, 49, 55, 60, 65, 76, 83, 90, 96, 107, 112; then all remaining surahs. Complete contiguous passages even if they challenge the project thesis; do not treat priority list as a filter. Each batch must show delta, record all addresses, and add segment-level context and exceptions.
 - High-impact red-team passages: 4:3, 4:24–25, 4:34–35, 4:129, 65:4; 2:178–179, 2:190–193, 5:33–38, 8:39, 9:1–15, 9:29, 47:4; 2:256, 4:137, 10:99, 18:29; 23:5–6, 70:29–30; 2:282 and 4:11–12. Several are already indexed but not adjudicated. Compare original Arabic, independent tafsir traditions, historical law and modern safeguarding; identify harmed parties and serious objections.
 - Halal/haram complete inventory: all explicit permissibility and restriction language, dietary passages 2:168–173, 5:1–5/87–96, 6:118–121/136–150, 16:114–116; exceptions of necessity and warnings against unauthorized prohibitions. Add animal/creation passages 6:38, 16:5–8, 22:36–37, 55:7–9; separate devotional reasons and empirical welfare. Do not call every moral prohibition a statutory crime.
@@ -84,4 +93,4 @@ Norm-segment schema for future reviewed layer: verse:ordinal; source hash; surah
 - Build creator export only after source IDs and approval gates are wired. Public-facing chapters lead with plain-language strongest defensible synthesis; private/research layer includes full uncertainty. No autonomous publication.
 
 ## Acceptance test
-Complete address enumeration is proven, complete normative analysis is not. v0.3 segment examples remain first-pass research, not independently adjudicated records. Atlas completion requires every verse reviewed for all segment roles, including no-direct-norm/context decisions; every relevant segment linked to exact edition, context and interpretation, exceptions and countertexts; independent coverage reconciliation and human specialist review. Each empirical/history claim needs its own evidence, rather than inheriting Quranic authority. Preserve falsification, correction, and ownership in existing issues. No new canonical claim promotion.
+Complete address enumeration is proven, complete normative analysis is not. v0.4 atomic segments remain first-pass research, not independently adjudicated records. Atlas completion requires every verse reviewed for all segment roles, including no-direct-norm/context decisions; every relevant segment linked to exact edition, context and interpretation, exceptions and countertexts; independent coverage reconciliation and human specialist review. Each empirical/history claim needs its own evidence, rather than inheriting Quranic authority. Preserve falsification, correction, and ownership in existing issues. No new canonical claim promotion.
