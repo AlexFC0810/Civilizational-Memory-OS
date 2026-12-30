@@ -1,4 +1,4 @@
-# Quranic moral and normative atlas — v0.5
+# Quranic moral and normative atlas — v0.6
 2026-12-30 | Research workbench, not a new canon, fatwa, completed translation or approved publication. Owners [#107](https://github.com/AlexFC0810/Civilizational-Memory-OS/issues/107) (atlas) and [#109](https://github.com/AlexFC0810/Civilizational-Memory-OS/issues/109) (Arabic source/translation).
 Parent: [research charter](../RESEARCH_CHARTER.md), [method/pilot](../RESEARCH_METHOD_AND_NORMATIVE_INVENTORY_PILOT.md), [book blueprint](../CIVILIZATIONAL_OPERATING_SYSTEM_BOOK_BLUEPRINT.md). This is the shared verse-address layer for all existing research; existing claim IDs and source ledgers remain authoritative.
 
@@ -10,7 +10,7 @@ Parent: [research charter](../RESEARCH_CHARTER.md), [method/pilot](../RESEARCH_M
 - Attribution: **Tanzil Quran Text (Uthmani, Version 1.1), Copyright (C) 2007–2026 Tanzil Project. CC BY 3.0; additional Tanzil terms require verbatim redistribution, attribution, link to https://tanzil.net/ and copyright notice.** Raw XML is not redistributed in this repository. Derived index contains verse IDs, status and internal lexical-cue flags only; glosses are original working English synopses, not a translation edition. Do not publish altered Arabic normalized strings.
 - This establishes the exact official digital edition, not independent historical manuscript preservation or evaluation of every recitation. Source upgrade must be versioned, diffed and approved rather than silently replacing the pin.
 
-## v0.5 · Who measures the measurer?
+## v0.5–v0.6 · Who measures the measurer, and who may draw a boundary?
 
 [Read the findings and correction log](READING_THE_MEASURE.md) · [historical source audit](../../../research-ledger/ISLAMIC_CIVILIZATION_OS_SOURCE_HARDENING.md#measure-2026-12-30) · [pilot notes](SEGMENT_PILOT_AND_AUTHORITY_BOUNDARIES.md)
 
@@ -20,13 +20,15 @@ Added 51 draft synopses in contiguous passages across 5:97–100, 7:29–34, 11:
 |---|---:|---:|---:|
 | [83 and 5:87–96](atomic-segments-83-and-5-87-96.tsv) | 46 | 84 | 408 |
 | [5:1–5, 7:31–33 and 11:84–88](atomic-segments-5-7-11.tsv) | 13 | 112 | 386 |
-| Total within the 371 draft addresses | 59 | 196 | 794 |
+| [2:168–173, 6:118–121/136–150, 16:114–119](atomic-segments-2-6-16-food-authority.tsv) | 31 | 123 | 655 |
+| Total within the 371 draft addresses | 90 | 319 | 1,449 |
 
-The extension separates conditions and list members more finely. Do not compare row counts as a measure of moral importance. All positions reconcile to the pinned XML. Reproduce from this directory with the original XML export.
+The extension separates conditions and list members more finely. Do not compare row counts as a measure of moral importance. All positions reconcile to the pinned XML. v0.6 adds the 31-verse food, permission, reported-restriction and authority batch; local hash recheck matched both XML pins; validator passed and all three batches are mutually disjoint and already covered by verse-level drafts. See [Halal and haram architecture](../HALAL_HARAM_ARCHITECTURE.md) for classical commentary comparison, synthesis, and empirical consequence cases. No new verse synopsis or coverage-index changes. Reproduce from this directory with the original XML export.
 
 ```sh
 python validate-segments.py atomic-segments-83-and-5-87-96.tsv --expect 83:1-36 --expect 5:87-96 --xml /path/to/pinned.xml
 python validate-segments.py atomic-segments-5-7-11.tsv --expect 5:1-5 --expect 7:31-33 --expect 11:84-88 --xml /path/to/pinned.xml
+python validate-segments.py atomic-segments-2-6-16-food-authority.tsv --expect 2:168-173 --expect 6:118-121 --expect 6:136-150 --expect 16:114-119 --xml /path/to/pinned.xml
 ```
 
 ## Actual coverage
@@ -40,12 +42,12 @@ python validate-segments.py atomic-segments-5-7-11.tsv --expect 5:1-5 --expect 7
 | Addresses not yet given either draft | 5,858 |
 | Lexical discovery cues found (nonexclusive) | 3,921 |
 | Fully drafted surahs (verse synopsis level) | 12 |
-| Verse addresses with first-pass atomic segmentation (subset of the 371) | 59 / 6,236 (0.95%) |
-| Draft atomic units | 196 |
-| Arabic word positions structurally accounted for | 794 |
+| Verse addresses with first-pass atomic segmentation (subset of the 371) | 90 / 6,236 (1.44%) |
+| Draft atomic units | 319 |
+| Arabic word positions structurally accounted for | 1,449 |
 | Independently adjudicated normative segments | 0 in this atlas release |
 
-[Draft verse records](draft-verse-records.tsv) contain one verse-address synopsis per new row, multiple role/domain tags, and explicit uncertainty where obvious. They are **not** exhaustive multi-segment extraction, legal rulings, or peer-reviewed exegesis. See the two segment batches above for clause-level work. [Coverage index](coverage-index.json) stores all addresses compactly as 114 arrays with per-verse status and bit mask. [Build/validate script](build-coverage.py) verifies exact source hashes, metadata counts, addresses, uniqueness, and generates the index. Run:
+[Draft verse records](draft-verse-records.tsv) contain one verse-address synopsis per new row, multiple role/domain tags, and explicit uncertainty where obvious. They are **not** exhaustive multi-segment extraction, legal rulings, or peer-reviewed exegesis. See the three segment batches above for clause-level work. [Coverage index](coverage-index.json) stores all addresses compactly as 114 arrays with per-verse status and bit mask. [Build/validate script](build-coverage.py) verifies exact source hashes, metadata counts, addresses, uniqueness, and generates the index. Run:
 ```sh
 python build-coverage.py --xml /path/to/pinned.xml --metadata /path/to/pinned-metadata.xml --output coverage-index.json
 ```
@@ -102,7 +104,7 @@ Norm-segment schema for future reviewed layer: verse:ordinal; source hash; surah
 | Interfaith justice, peace, coercion, power | [Tolerance comparative history](../../../source-cards/008_tolerance_comparative_history.md), [conquest and conversion](../../../source-cards/014_conquest_and_conversion.md), [Medina covenant](../../../source-cards/016_medina_covenant.md), [common covenants](../../../canon/CONCENTRIC_COVENANTS_UMMAH_AND_ABRAHAMIC_COMMONS.md). |
 
 ## Queue for the next meaningful proofs
-- **Next after v0.5** — Compare 42:13 and 5:48 on continuity and diverse covenants in context. Independently review the two atomic batches. Keep word coverage, interpretive completeness and scholarly adjudication separate. Use the selected tafsir alongside contrary readings; connect the results to the existing halal/haram, accountability, and interfaith dossiers rather than duplicating their claims.
+- **Next after v0.6** — Compare 42:13 and 5:48 on continuity and diverse covenants in context. Independently review the three atomic batches. Expand 4:29–31, 2:275–283, 22:34–38, then the prior 17:23–39 pilot; connect harms and rights to [new research chapter](../HALAL_HARAM_ARCHITECTURE.md). Keep word coverage, interpretive completeness and scholarly adjudication separate. Use the selected tafsir alongside contrary readings; connect the results to the existing halal/haram, accountability, and interfaith dossiers rather than duplicating their claims.
 - Sequential coverage batches: first 1, 2, 4, 5, 6, 9, 16, 17, 24, 31, 33, 49, 55, 60, 65, 76, 83, 90, 96, 107, 112; then all remaining surahs. Complete contiguous passages even if they challenge the project thesis; do not treat priority list as a filter. Each batch must show delta, record all addresses, and add segment-level context and exceptions.
 - High-impact red-team passages: 4:3, 4:24–25, 4:34–35, 4:129, 65:4; 2:178–179, 2:190–193, 5:33–38, 8:39, 9:1–15, 9:29, 47:4; 2:256, 4:137, 10:99, 18:29; 23:5–6, 70:29–30; 2:282 and 4:11–12. Several are already indexed but not adjudicated. Compare original Arabic, independent tafsir traditions, historical law and modern safeguarding; identify harmed parties and serious objections.
 - Halal/haram complete inventory: all explicit permissibility and restriction language, dietary passages 2:168–173, 5:1–5/87–96, 6:118–121/136–150, 16:114–116; exceptions of necessity and warnings against unauthorized prohibitions. Add animal/creation passages 6:38, 16:5–8, 22:36–37, 55:7–9; separate devotional reasons and empirical welfare. Do not call every moral prohibition a statutory crime.
