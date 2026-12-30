@@ -81,7 +81,7 @@ verse_id	roles	domains	working_gloss
 5:93	exception,virtue	food,faith,accountability	No blame for what was consumed under the stated faith, mindfulness and good-action conditions; classical prior-consumption reading to compare with 5:90–91.
 5:94	test,warning	animals,worship,accountability	Accessible game described as a test of reverence for God unseen; warning against transgressing afterward.
 5:95	prohibition,duty,condition	animals,worship,justice,care	No killing game in consecration; deliberate violation carries compensation corresponding to livestock judged by two equitable persons, offering, feeding or equivalent fasting; scope and legal calculation need review.
-5:96	permission,prohibition,condition	food,animals,worship	Sea game and its food allowed for residents/travelers; land game forbidden while consecrated; divine accountability.
+5:96	permission,prohibition,condition	food,animals,worship	Sea game and its food allowed for those addressed and travelers; land game forbidden while consecrated; divine accountability.
 6:38	theology,description	animals,faith	Land creatures and birds described as communities like humans, ultimately gathered to their Lord; not a slaughter statute.
 6:118	duty,permission	food,faith	Eat from that over which God's name is mentioned, in context of faith in His signs.
 6:119	question,exception,warning	food,knowledge,care	Challenges avoidance of foods over which God is named; restrictions detailed with necessity exception; warns against desires unsupported by knowledge.
@@ -194,7 +194,7 @@ verse_id	roles	domains	working_gloss
 83:23	description	faith	Image of looking from couches.
 83:24	description	faith	Joy recognizable in their faces.
 83:25	description	faith	Sealed pure drink imagery in afterlife.
-83:26	virtue,description	faith,accountability	Musk seal imagery and exhortation to compete toward that reward, not a worldly intoxicant permission.
+83:26	virtue,description	faith,accountability	Musk as seal or finish and exhortation to compete toward that reward, not a worldly intoxicant permission.
 83:27	description	faith	Drink mixed with Tasnim.
 83:28	description	faith	Spring from which those brought near drink.
 83:29	narrative,critique	dignity,faith	Wrongdoers described mocking believers.
@@ -302,3 +302,54 @@ verse_id	roles	domains	working_gloss
 112:2	theology	faith	God is al-Samad; self-sufficiency/refuge senses require lexical and theological comparison.
 112:3	theology	faith	God neither begets nor is begotten.
 112:4	theology	faith	None comparable to Him.
+5:97	theology,purpose	worship,knowledge	The Kaaba, sacred month, offerings and garlands are presented as supports for people, linked to knowing God's encompassing knowledge.
+5:98	duty,theology	mercy,accountability	Know both the severity of punishment and God's forgiveness and mercy.
+5:99	description	knowledge,accountability	Messenger charged with delivery here. God knows disclosed and hidden things.
+5:100	command,contrast	knowledge,faith	Bad and good differ even when the abundance of the bad impresses. People of understanding are urged to heed God.
+7:29	command,theology	justice,worship	Say that God commands equity. Direct worship sincerely to Him and remember return.
+7:30	description	faith,knowledge	Contrasts guidance and error, including people who take devils as allies yet think themselves guided.
+7:31	command,prohibition	worship,food	Children of Adam addressed about adornment at worship, eating and drinking without excess.
+7:32	challenge,description	food,faith	Questions who has prohibited divine adornment and good provisions. Distinguishes this life and exclusive enjoyment on resurrection day, with scope to review.
+7:33	prohibition	justice,faith,knowledge	Overt and hidden indecencies, sin, unjust aggression, associating partners without warrant and speaking about God without knowledge are forbidden.
+7:34	description	accountability	Each community has a term it can neither delay nor advance when it comes.
+11:84	narrative,prohibition,warning	trade,faith	Shuayb calls Midian to worship God alone and stop giving short measure and weight. He sees prosperity yet fears punishment.
+11:85	narrative,duty,prohibition	trade,justice	Shuayb calls for full, equitable measurement, no diminution of people's due and no spreading corruption.
+11:86	narrative,condition,limit	trade,authority	What God leaves is better for believers. Shuayb disclaims being their keeper.
+11:87	narrative,question	worship,wealth	His people question whether prayer should constrain ancestral worship or their discretion over wealth.
+11:88	narrative,purpose,limit	authority,faith	Shuayb rejects doing what he forbids them. He seeks reform within capacity and relies on God.
+11:89	narrative,warning	accountability	Shuayb warns that hostility to him may bring consequences like those of earlier peoples.
+11:90	narrative,command	mercy,faith	He urges seeking forgiveness and returning to the merciful, loving Lord.
+11:91	narrative,threat	conflict,power	His people profess incomprehension and weakness in him, invoking kin as what restrains a threat of stoning.
+11:92	narrative,challenge	power,accountability	Shuayb questions their preference for his clan over God, whose knowledge encompasses their deeds.
+11:93	narrative,warning	accountability	He challenges them to act and wait for disclosure of dishonor and falsehood. The imperative carries a threat here.
+11:94	narrative	mercy,accountability	Divine mercy saves Shuayb and fellow believers while a blast overtakes wrongdoers.
+11:95	narrative,warning	accountability	Midian's disappearance is compared to Thamud's.
+26:176	narrative	faith	People of the thicket reject the messengers.
+26:177	narrative,question	faith	Shuayb asks whether they will heed God.
+26:178	narrative,description	authority	He identifies himself as a trustworthy messenger.
+26:179	narrative,command	authority,faith	He calls them to heed God and obey him.
+26:180	narrative,description	wealth,authority	He seeks no fee from them and expects reward from the Lord of the worlds.
+26:181	narrative,duty,prohibition	trade,justice	Give full measure and do not be among those causing loss.
+26:182	narrative,duty	trade,justice	Weigh with a straight balance.
+26:183	narrative,prohibition	trade,justice	Do not deprive people of what is theirs or spread corruption in the land.
+26:184	narrative,command	faith	He calls them to heed the creator of them and earlier generations.
+26:185	narrative,accusation	knowledge	They accuse him of being bewitched.
+26:186	narrative,accusation	knowledge	They cite his humanity and suspect him of lying.
+26:187	narrative,challenge	knowledge	They demand fragments of sky fall upon them as a test of his truthfulness.
+26:188	narrative,reply	accountability	He replies that his Lord knows best what they do.
+26:189	narrative,warning	accountability	Rejection is followed by punishment on the day of the canopy. Keep this scene distinct from 11:94.
+26:190	description	faith,knowledge	The episode is presented as a sign amid widespread disbelief.
+26:191	theology	mercy,power	The Lord described as mighty and merciful.
+55:1	theology	mercy	Divine name foregrounding mercy, read with the following actions.
+55:2	description	knowledge	Teaching the Quran.
+55:3	description	creation	Creation of the human being.
+55:4	description	knowledge	Teaching expression or articulation.
+55:5	description	creation	Sun and moon described in terms of reckoning.
+55:6	description	creation,worship	Najm and trees prostrate. Plant versus star reading remains open.
+55:7	description	creation,justice	Raising the sky and setting the balance. Concrete and figurative scope to review.
+55:8	limit,purpose	justice	Transgression concerning the balance is foreclosed.
+55:9	command,prohibition	trade,justice	Establish weight with equity and do not diminish the balance.
+55:10	description	creation	Earth set down for creatures.
+55:11	description	creation,food	Fruit and date palms with sheaths.
+55:12	description	creation,food	Grain with husk and rayhan, whose precise sense requires review.
+55:13	question	gratitude	Dual address asking which of the Lord's favors the two deny.
